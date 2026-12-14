@@ -1,4 +1,4 @@
-# Ansible Nginx site
+# Ansible Nginx  
 
 Плейбук создаёт каталог сайта, HTML-страницу и конфиг Nginx.
 Параметры задаются переменными `app_name`, `root_dir`, `nginx_port`.
